@@ -17,14 +17,17 @@ const DEFAULT = {
   settings: {},
 };
 
+// Copia profunda sin structuredClone (no existe en iPhone con iOS anterior a 15.4).
+const clone = (o) => JSON.parse(JSON.stringify(o));
+
 let state = load();
 
 function load() {
   try {
     const raw = localStorage.getItem(KEY);
-    if (raw) return { ...structuredClone(DEFAULT), ...JSON.parse(raw) };
+    if (raw) return { ...clone(DEFAULT), ...JSON.parse(raw) };
   } catch (e) { /* sin almacenamiento */ }
-  return structuredClone(DEFAULT);
+  return clone(DEFAULT);
 }
 
 export function save() {
@@ -93,6 +96,6 @@ export function levelInfo(xp) {
 }
 
 export function resetAll() {
-  state = structuredClone(DEFAULT);
+  state = clone(DEFAULT);
   save();
 }

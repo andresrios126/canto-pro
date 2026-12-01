@@ -12,7 +12,7 @@ import { EXERCISES } from './data/exercises.js';
 import { findVoice } from './data/voices.js';
 import { noteName } from './audio.js';
 
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.0.1';
 
 const MODULES = [
   { key: 'curso', icon: '📚', title: 'Curso', desc: `${ALL_LESSONS.length} lecciones avanzadas` },

@@ -1,6 +1,6 @@
 // Service worker de Canto Pro: caché para usar la app sin internet.
 // Al cambiar cualquier archivo, sube CACHE_VERSION.
-const CACHE_VERSION = 'canto-pro-v1.0.0';
+const CACHE_VERSION = 'canto-pro-v1.0.1';
 
 const ASSETS = [
   './',
