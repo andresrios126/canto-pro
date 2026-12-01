@@ -1,6 +1,6 @@
 # 🎙️ Canto Pro
 
-App web progresiva (PWA) en español: **curso de canto de nivel avanzado**. Se publica en GitHub Pages con el flujo `.github/workflows/pages.yml` al hacer push a `main`. Funciona sin internet y se instala en la pantalla de inicio. Todo el progreso se guarda en el dispositivo.
+App web progresiva (PWA) en español: **curso de canto de nivel avanzado**. Se publica en **https://andresrios126.github.io/canto-pro/**: cada push a `main` copia la app a la rama `gh-pages` (flujo `.github/workflows/pages.yml`). Funciona sin internet y se instala en la pantalla de inicio. Todo el progreso se guarda en el dispositivo.
 
 ## Módulos
 
